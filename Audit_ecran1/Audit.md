@@ -1,12 +1,12 @@
 ## Ecran 1 
 
--  STOP et Reset sont collés : une action d'arrêt et une action de remise en marche sont à portée du même geste | Fitts
+- STOP et Reset sont collés : une action d'arrêt et une action de remise en marche sont à portée du même geste | Fitts
 
 - STOP et Reset ont une taille similaire : la fonction de sécurité ne se démarque pas
 
 - STOP placé dans l'header sans zone sécurité dédiée  | Fitts
 
-- STOP ne fais pas la taille d'un bouton critique (pas plus grand que les autres boutons) | Fitts |
+- STOP ne fais pas la taille d'un bouton critique (pas plus grand que les autres boutons) | Fitts 
 
 - Libellé "Reset" ambigu : on ne sait pas ce qui est réinitialisé 
 
@@ -36,7 +36,7 @@
 
 - État du programme non explicite (en cours, en pause, arrêté ?) à côté de "cycle 12/40" | Miller 
 
-- Vue 3D sans alternative textuelle (position, état de collision) |
+- Vue 3D sans alternative textuelle (position, état de collision) 
 
 - "-"/"+" sans nom accessible contextualisé (« diminuer J3 ») 
 
