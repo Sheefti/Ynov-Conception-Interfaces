@@ -51,5 +51,3 @@
 - Télémétrie superposée au flux vidéo : contraste variable selon l'image 
 
 - Flux caméra FPV sans information textuelle d'état (actif, perdu) 
-
-- Ordre de tabulation incertain dans une grille de 24 boutons 

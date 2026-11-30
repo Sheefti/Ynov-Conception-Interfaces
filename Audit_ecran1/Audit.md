@@ -43,5 +43,3 @@
 - Petit texte de pied d'écran : contraste à risque 
 
 - STOP / Reset potentiellement distingués par la seule couleur 
-
-- Ordre de tabulation et focus non garantis jusqu'à STOP 
