@@ -58,11 +58,3 @@ flowchart LR
     ├── audits/        ← captures AVANT / APRÈS des écrans R1 → R4
     └── wireframes/    ← exports des écrans E1 → E5 + E4bis
 ```
-
-## Avancement
-
-| Séance | Contenu | État |
-|---|---|---|
-| TP1 | Audit R1 → R4, cadrage, wireframes annotés, checklist WCAG 2.1 AA | ✅ |
-| TP2 | Prototype interactif complet, design system minimal | ⏳ 25 janvier |
-| TP3 | Test utilisateur (3 à 5 testeurs) et itération | ⏳ |
