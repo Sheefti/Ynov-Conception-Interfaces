@@ -1,29 +1,24 @@
-- 40 tuiles identiques affichées au même niveau | Miller 
+## Ecran 3 - FleetWatch (flotte AGV)
 
-- Aucun état lisible sur les tuiles : un AGV en défaut ne ressort pas 
+**état de la flotte**
+- 40 tuiles identiques au même niveau (Miller)
+- aucun état lisible sur les tuiles, un AGV en panne se voit pas
+- état sûrement juste en couleur (petits points)
+- pas de résumé global : combien en mission / en alerte / à l'arrêt ? (Miller)
+- juste l'ID (AGV-100 → 139), pas de position ni de mission (Miller)
 
-- État probablement porté par la couleur seule 
+**alertes**
+- alertes dans un onglet à part, loin de la vue principale (Fitts)
+- onglet "Alertes" sans compteur -> on sait même pas qu'il y en a une
+- pas de tri par sévérité (Miller / Hick)
 
-- Pas de synthèse globale (combien en mission, en alerte, à l'arrêt) | Miller 
+**actions**
+- 40 menus "⋯" : actions cachées + répétées 40 fois (Hick)
+- les "⋯" sont minuscules (Fitts)
+- les "⋯" ont pas de nom accessible différent
+- pas d'arrêt d'urgence visible (Fitts)
 
-- Alertes reléguées dans un onglet séparé, loin de la vue principale | Fitts 
-
-- Onglet "Alertes" »" sans compteur : on ne sait pas qu'il y a une alerte 
-
-- Pas de tri par sévérité | Miller / Hick 
-
-- 40 menus "⋯" : actions cachées et répétées 40 fois | Hick 
-
-- Menus "⋯" petits | Fitts 
-
-- Menus "⋯" sans nom accessible distinct 
-
-- Tuiles non regroupées par zone d'entrepôt | Miller 
-
-- Ni filtre, ni recherche, ni pagination pour 40 éléments | Miller 
-
-- Identifiant (AGV-100 → 139) seule information : pas de localisation ni de mission | Miller 
-
-- Aucune commande d'arrêt d'urgence visible | Fitts 
-
-- Pas de hiérarchie visuelle entre titre, navigation et contenu 
+**navigation**
+- tuiles pas regroupées par zone d'entrepôt (Miller)
+- ni filtre, ni recherche, ni pagination pour 40 éléments (Miller)
+- pas de vraie hiérarchie entre titre / nav / contenu

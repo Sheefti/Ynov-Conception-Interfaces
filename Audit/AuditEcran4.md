@@ -1,29 +1,24 @@
-- Libellés génériques "param_01" --> "param_16" : impossible de savoir ce qu'on modifie 
+## Ecran 4 - PathForge (trajectoire soudure)
 
-- Nommage incohérent ("param17" sans tiret bas) 
+**libellés**
+- "param_01" -> "param_16" : impossible de savoir ce qu'on modifie
+- et "param17" sans tiret bas -> nommage pas cohérent
+- aucune unité (mm, °, mm/s...)
+- 2 blocs X / Y / Z en haut à gauche mais on sait pas à quel waypoint ils correspondent
 
-- Toutes les valeurs identiques (1.234567) : aucun repère pour lire ou comparer | Miller 
+**lisibilité**
+- toutes les valeurs à 1.234567 -> aucun repère pour lire / comparer (Miller)
+- 17 champs en liste plate (Miller)
+- aucun groupe (position, orientation, process, avancé)
+- 6 décimales partout, ça surcharge (Miller)
+- champs avancés et essentiels au même niveau, pas de divulgation progressive (Hick)
+- liste longue sans recherche ni navigation (Miller)
 
-- 17 champs dans une liste plate | Miller 
+**export**
+- "Exporter" collé au titre, donc au début du parcours au lieu de la fin (Fitts)
+- "Exporter" quoi exactement ?
+- pas de vérif ni de confirmation avant export
 
-- Aucun groupe (position, orientation, process, avancé) 
-
-- Précision à 6 décimales : surcharge de lecture | Miller 
-
-- Aucune unité (mm, °, mm/s…) 
-
-- Aucune plage autorisée affichée 
-
-- Deux blocs X / Y / Z sans indiquer à quel waypoint ils appartiennent 
-
-- Champs avancés et essentiels au même niveau (pas de divulgation progressive) | Hick 
-
-- Liste longue sans recherche ni navigation | Miller
-
-- "Exporter" placé contre le titre, au début du parcours au lieu de la fin | Fitts 
-
-- "Exporter" ne dit pas ce qui est exporté 
-
-- Export sans contrôle de validité ni confirmation 
-
-- Pas de message d'erreur prévu pour une valeur hors limites 
+**saisie**
+- pas de plage autorisée affichée
+- pas de message d'erreur prévu si valeur hors limites

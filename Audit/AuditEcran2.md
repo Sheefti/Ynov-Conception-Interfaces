@@ -1,53 +1,38 @@
-- 24 commandes affichées simultanément | Hick 
+## Ecran 2 - SkyLink (drone)
 
-- Toutes les commandes ont le même gabarit : aucune priorité visible | Fitts 
+**commandes**
+- 24 commandes affichées d'un coup (Hick)
+- toutes la même taille -> aucune priorité (Fitts)
+- pilotage + caméra + sécurité tout mélangé dans la même grille
+- Armer et Décoller collés et pareils que les autres boutons (Gestalt proximité + similarité, Fitts)
+- pas contextuel : Armer/Décoller dispo en vol, commandes de vol dispo au sol (Hick)
+- paires coupées sur 2 lignes (Yaw + en fin de ligne, Yaw − au début de la suivante)
+- yaw / pitch / roll / gaz = axes continus mais pilotés avec des boutons -> faut spammer (Fitts)
+- modes auto (Orbit, Follow, POI) mélangés avec le manuel (Hick)
+- grille trop serrée, petites cibles (Fitts)
 
-- Pilotage, caméra et sécurité mélangés dans la même grille 
+**sécurité**
+- RH et AT tout en bas de la grille, les plus loin à atteindre (Fitts)
+- même taille que "Zoom −" alors que c'est de la sécu (Fitts)
+- RH / AT abrégés, incompréhensible si t'es pas formé
+- pas de zone sécurité encadrée
+- pas d'arrêt d'urgence / coupure moteurs visible (Fitts)
 
-- "Armer" et "Décoller" contigus et identiques aux autres boutons | G-Prox · G-Sim · Fitts 
+**libellés**
+- abréviations partout : "Gimbal dn", "RH", "AT"
+- mélange FR / EN (Armer, Décoller vs Hover, Follow, Spd, Wind)
 
-- Commandes non contextuelles : "Armer" / "Décoller" restent proposés en vol, les commandes de vol restent proposées au sol | Hick 
+**télémétrie**
+- 17 indicateurs tous au même niveau (Miller)
+- rien n'est regroupé (énergie / vol / retour / environnement) (Miller)
+- pas d'unités (Spd 6.2, Wind 3.1, Dist 210, Climb 0.2)
+- abréviations techniques (Spd, Hdg, RSSI, Climb)
+- GPS 14 et Sat 14 = doublon (Miller)
+- Lat / Lon en premier niveau alors que ça sert quasi jamais en pilotage (Miller)
+- batterie aussi visible que la température alors que c'est critique (Miller)
+- mode "LOIT" ?? 
 
-- RH et AT (actions de sécurité) placés en fin de grille, les plus loin à atteindre | Fitts 
-
-- RH et AT de la même taille que "Zoom −" | Fitts 
-
-- RH et AT abrégés, incompréhensibles sans formation 
-
-- Aucune zone sécurité encadrée 
-
-- Aucune commande d'arrêt d'urgence / coupure moteurs visible | Fitts 
-
-- Paires de boutons séparées sur deux lignes (Yaw + en fin de ligne, Yaw − en début de la suivante)
-
-- Axes continus (yaw, pitch, roll, gaz) pilotés par boutons discrets : appuis répétés | Fitts 
-
-- Modes automatiques (Orbit, Follow, POI) mélangés aux commandes manuelles | Hick 
-
-- Libellés abrégés : "Gimbal dn", "RH", "AT" 
-
-- Mélange de langues (Armer, Décoller / Hover, Follow, Spd, Wind) 
-
-- Cibles serrées dans la grille | Fitts 
-
-- 17 indicateurs de télémétrie au même niveau | Miller 
-
-- Indicateurs non regroupés (énergie, vol, retour, environnement) | Miller 
-
-- Valeurs sans unité (Spd 6.2, Wind 3.1, Dist 210, Climb 0.2) 
-
-- Abréviations techniques (Spd, Hdg, RSSI, Climb) 
-
-- Doublon GPS 14 / Sat 14 | Miller 
-
-- Lat / Lon au premier niveau alors qu'elles sont rarement utiles en pilotage | Miller 
-
-- Batterie (critique) au même poids que la température | Miller 
-
-- Mode "LOIT" cryptique 
-
-- "Link OK" petit et isolé en coin, état probablement porté par la couleur | Fitts 
-
-- Télémétrie superposée au flux vidéo : contraste variable selon l'image 
-
-- Flux caméra FPV sans information textuelle d'état (actif, perdu) 
+**accessibilité**
+- "Link OK" tout petit dans le coin, état sûrement juste en couleur (Fitts)
+- télémétrie par-dessus la vidéo -> contraste qui change selon l'image
+- flux FPV sans info texte sur son état (actif ? perdu ?)
