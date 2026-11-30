@@ -232,7 +232,7 @@ Dans Figma (page `01 - Cadrage`), chaque écran est présenté en **avant / apr�
 
 ## 4. Wireframes basse fidélité
 
-**Gabarit commun** (tablette 1280 × 800, niveaux de gris uniquement)
+**Gabarit commun** (tablette 1280 × 800, thème sombre)
 
 | Zone | Rôle |
 |---|---|
@@ -242,7 +242,23 @@ Dans Figma (page `01 - Cadrage`), chaque écran est présenté en **avant / apr�
 | D · Travail | Plan de l'entrepôt, diagnostic, confirmation |
 | Z · Sécurité | Bord droit, fixe : `ARRÊT D'URGENCE FLOTTE` 160 × 160 px |
 
-Règles transverses : cibles ≥ 44 × 44 px (boutons d'action 56 px pour les gants) · texte `#111827` sur blanc (17,7:1), secondaire `#595959` (7,0:1) · tout état = texte + icône (rond = mission, demi-cercle = charge, triangle = alerte, carré = arrêt).
+Règles transverses : cibles ≥ 44 × 44 px (boutons d'action 56 px pour les gants) · tout état = texte + icône (rond = mission, demi-cercle = charge, triangle = alerte, carré = arrêt).
+
+**Palette et contrastes mesurés** (valeurs relevées au pixel sur les exports PNG, ratio calculé selon la formule de luminance relative WCAG 2.1)
+
+| Usage | Avant-plan | Fond | Ratio | Seuil AA | Résultat |
+|---|---|---|---|---|---|
+| Texte principal | `#F1F5F9` | `#0F172A` | 16,3:1 | 4,5:1 | ✅ |
+| Texte secondaire (sur fond de page) | `#94A3B8` | `#0F172A` | 7,0:1 | 4,5:1 | ✅ |
+| Texte secondaire (sur carte) | `#94A3B8` | `#1B2230` | 6,2:1 | 4,5:1 | ✅ |
+| Bouton principal (`Diagnostiquer`, `Confirmer`) | `#FFFFFF` | `#2563EB` | 5,2:1 | 4,5:1 | ✅ |
+| Bouton `ARRÊT D'URGENCE FLOTTE` | `#FFFFFF` | `#B91C1C` | 6,5:1 | 4,5:1 | ✅ |
+| Icône alerte (triangle) | `#F59E0B` | `#0F172A` | 8,3:1 | 3:1 | ✅ |
+| Icône arrêt (carré) | `#EF4444` | `#0F172A` | 4,7:1 | 3:1 | ✅ |
+| Icône mission (rond) / bordure succès E5 | `#22C55E` | `#0F172A` / `#1B2230` | 7,8:1 / 7,0:1 | 3:1 | ✅ |
+| Bordure des compteurs et cartes | `#64748B` | `#0F172A` / `#1B2230` | 3,8:1 / 3,4:1 | 3:1 | ✅ |
+| Bordure de la modale E4 | `#475569` | `#0F172A` | 2,4:1 | 3:1 | ⚠ à corriger : passer à `#64748B` (3,8:1 sur la modale, 4,1:1 sur le voile) |
+| Texte des boutons désactivés | `#64748B` | `#1C2535` | 3,2:1 | exempté (composant inactif) | — |
 
 ### E1 · Vue d'état globale
 
@@ -298,22 +314,43 @@ Règles transverses : cibles ≥ 44 × 44 px (boutons d'action 56 px pour les ga
 
 ## 5. Checklist WCAG 2.1 AA
 
-Légende : ✅ pris en compte · — non applicable
+Légende : ✅ pris en compte et vérifiable sur l'export · ◐ spécifié ci-dessous, à dessiner dans le prototype (TP2) · ⚠ défaut identifié, correction prévue · — non applicable
 
 | Critère | E1 | E2 | E3 | E4 | E4bis | E5 |
 |---|---|---|---|---|---|---|
 | **1.4.3** Contraste du texte ≥ 4,5:1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **1.4.11** Contraste des composants ≥ 3:1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **1.4.11** Contraste des composants ≥ 3:1 | ✅ | ✅ | ✅ | ⚠ | ✅ | ✅ |
 | **1.4.1** Pas d'information par la seule couleur | ✅ | ✅ | ✅ | — | ✅ | ✅ |
 | **1.1.1** Alternative textuelle | ✅ | ✅ | ✅ | — | — | — |
 | **2.3.1** Pas de clignotement | — | ✅ | — | — | ✅ | — |
 | Taille des cibles ≥ 44 px (réf. 2.5.5) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **2.4.3** Ordre de tabulation logique | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **2.4.3** Ordre de tabulation logique (détail ci-dessous) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **2.4.6** Libellés explicites | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **2.4.7** Focus visible | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ |
+| **3.3.2** Étiquettes ou instructions | — | — | ✅ | — | ✅ | — |
 | **3.2.3 / 3.2.4** Navigation et identification cohérentes | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **4.1.3** Messages d'état | — | ✅ | — | — | ✅ | ✅ |
 
 > WCAG 2.1 n'a pas de critère AA de taille de cible (2.5.5 est AAA). Nous adoptons 44 × 44 px comme seuil projet, et 56 px pour un usage avec gants.
+
+**Précisions**
+
+- **1.4.11 sur E4** : la bordure de la modale (`#475569`) n'atteint que 2,4:1 ; elle sera passée à `#64748B` dans Figma (voir tableau des contrastes, section 4).
+- **2.4.7 Focus visible** : les wireframes ne montrent pas encore l'état focus. Spécification retenue : anneau de **3 px `#FDE047`**, décalé de 2 px à l'extérieur du composant. Il ressort à 13,5:1 sur `#0F172A` et 12,1:1 sur `#1B2230`, donc aussi autour des boutons bleus et du bouton rouge, qui sont posés sur ces fonds. Le focus ne disparaît jamais (pas de `outline: none`).
+- **3.3.2 Étiquettes** : E3, le groupe de 3 options est étiqueté par la question « Que voulez-vous faire ? » (légende de groupe) et l'instruction « Choisissez une action pour continuer » ; E4bis, chaque case a un libellé cliquable, la liste a l'étiquette visible « Cause : », et la condition d'activation de `Réarmer la flotte` est écrite sous le bouton.
+
+**Ordre de tabulation (2.4.3)**
+
+L'ordre suit la lecture visuelle : en-tête → colonne gauche → colonne centrale → zone sécurité à droite.
+
+| Écran | Ordre du focus |
+|---|---|
+| E1 | `Voir l'historique` → Zone A → Zone B → Zone C → Zone D → `Voir les missions` → `ARRÊT D'URGENCE FLOTTE` |
+| E2 | `Diagnostiquer AGV-117` → `Acquitter` → Zone A → B → C → D → `Voir les missions` → `ARRÊT D'URGENCE FLOTTE` |
+| E3 | `Vue globale` (fil d'Ariane) → `Afficher les données capteurs` → groupe d'options (une seule tabulation, flèches ↑ ↓ pour changer d'option) → `Retour` → `Continuer` → `ARRÊT D'URGENCE FLOTTE` |
+| E4 | Focus initial sur `Annuler` (action sans risque) → `Confirmer la replanification` → `ARRÊT D'URGENCE FLOTTE` → retour à `Annuler`. Le focus reste dans la modale et la zone sécurité ; `Échap` = Annuler |
+| E4bis | Case « Zones dégagées » → case « Cause identifiée » → liste `Cause` → `Réarmer la flotte` |
+| E5 | Le message « Action réussie » est annoncé (message d'état, 4.1.3) → `Voir dans le journal` → `Retour à la vue globale` → `ARRÊT D'URGENCE FLOTTE` |
 
 ---
 
@@ -327,6 +364,6 @@ Légende : ✅ pris en compte · — non applicable
 | Grandes cibles (gants) vs densité d'information | Boutons de 56 px, densité compensée par le chunking et la divulgation progressive |
 | Alarme sonore vs bruit ambiant | Son + texte + icône, sans clignotement |
 
-**Difficulté rencontrée** : les contrastes des écrans audités n'ont pas pu être mesurés sur les PDF ; ils sont signalés comme risques et seront vérifiés au contrast checker.
+**Difficulté rencontrée** : les contrastes des écrans audités (R1 → R4) n'ont pas pu être mesurés sur les PDF ; ils sont signalés comme risques et seront vérifiés au contrast checker. Les contrastes de nos propres wireframes, eux, ont été mesurés sur les exports (section 4).
 
 ---

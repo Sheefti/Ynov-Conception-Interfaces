@@ -11,8 +11,8 @@ Principe du projet : **concevoir avant de décorer**. Le parcours est validé en
 
 ## Équipe
 
-| _NGO Tao_ |
-| _GIREAU Noah_ |
+- NGO Tao
+- GIREAU Noah
 
 ## Liens
 
@@ -20,6 +20,7 @@ Principe du projet : **concevoir avant de décorer**. Le parcours est validé en
 |---|---|
 | Fichier Figma (cadrage, audit, wireframes annotés, prototype) | [TP Interfaces](https://www.figma.com/design/XAOqNC6unAqvC555IN0IfD/TP-Interfaces) |
 | Rendu du TP1 | [RENDU-TP1.md](RENDU-TP1.md) |
+| Notes d'audit brutes | [Audit/](Audit/) |
 
 **Dans Figma**
 
@@ -54,6 +55,7 @@ flowchart LR
 .
 ├── README.md          ← ce fichier
 ├── RENDU-TP1.md       ← audit, cadrage, wireframes, checklist WCAG
+├── Audit/             ← notes de travail brutes de l'audit (AuditEcran1 → 4)
 └── assets/
     ├── audits/        ← captures AVANT / APRÈS des écrans R1 → R4
     └── wireframes/    ← exports des écrans E1 → E5 + E4bis
